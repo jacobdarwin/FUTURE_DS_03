@@ -1,0 +1,11 @@
+Student_ID,Department,Year,Event_Name,Rating,Speaker_Quality,Organization,Venue,Comments
+S001,Computer Science,3,TechFest 2025,4,5,4,3,Great event but seating was limited
+S002,Electronics,2,TechFest 2025,5,5,5,4,Excellent organization and inspiring sessions
+S003,Mechanical,4,TechFest 2025,3,4,3,3,Good event but food could be better
+S004,IT,1,TechFest 2025,2,3,2,2,Too crowded and poor mic quality
+S005,Computer Science,2,TechFest 2025,4,4,5,5,Everything was well managed
+S006,Civil,3,TechFest 2025,5,5,5,4,Loved the event and coordination
+S007,Electrical,4,TechFest 2025,3,3,4,3,Average overall experience
+S008,Mechanical,1,TechFest 2025,4,5,4,5,Great energy and venue
+S009,IT,3,TechFest 2025,5,5,5,5,One of the best college events ever
+S010,Civil,2,TechFest 2025,3,3,4,3,Food and timing can improve
